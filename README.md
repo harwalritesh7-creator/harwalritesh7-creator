@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋, I'm Ritesh Harwal
 
-<!--
-**harwalritesh7-creator/harwalritesh7-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer | Java Enthusiast | Frontend Learner  
+🚀 Passionate about coding, problem solving, and building real-world projects  
+📍 From India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Currently learning **Java + Web Development**
+- 💡 Interested in **Software Development, Backend & Problem Solving**
+- 🔭 Working on improving my **DSA & coding skills**
+- 🌱 Exploring **Full Stack Development**
+- ⚡ Fun fact: I enjoy learning new tech every day
+
+---
+
+## 🛠️ Tech Stack
+
+- 💻 Languages: Java, C, JavaScript (learning)
+- 🌐 Web: HTML, CSS
+- 🗄️ Database: MySQL (basic)
+- ⚙️ Tools: Git, GitHub, VS Code
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=harwalritesh7-creator&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harwalritesh7-creator&layout=compact&theme=tokyonight)
+
+---
+
+## 🚀 Projects
+
+- 🔹 Basic Java Programs (DSA practice)
+- 🔹 HTML/CSS mini projects
+- 🔹 More projects coming soon...
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/harwalritesh7-creator
+- Email: (add your email here)
+- LinkedIn: (add your LinkedIn here)
+
+---
+
+⭐ *"Consistency is more important than perfection."*
