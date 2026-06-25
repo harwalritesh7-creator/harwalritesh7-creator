@@ -44,8 +44,8 @@
 ## 📫 Connect with Me
 
 - GitHub: https://github.com/harwalritesh7-creator
-- Email: (add your email here)
-- LinkedIn: (add your LinkedIn here)
+- Email: harwalritesh7gmail.com
+- LinkedIn: https://www.linkedin.com/in/ritesh-rg-182820335
 
 ---
 
