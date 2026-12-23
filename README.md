@@ -18,9 +18,9 @@
 
 ## 🛠️ Tech Stack
 
-- 💻 Languages: Java, C, JavaScript (learning)
+- 💻 Languages: Java 
 - 🌐 Web: HTML, CSS
-- 🗄️ Database: MySQL (basic)
+- 🗄️ Database: MySQL 
 - ⚙️ Tools: Git, GitHub, VS Code
 
 ---
